@@ -1,0 +1,16 @@
+.bg-custom {
+	background-color: #A7F4F8;
+}
+
+nav a {
+	color: black;
+}
+
+.jumbotron {
+	background-color: #6EE6EB;
+   clip-path: polygon(48% 5%, 100% 0, 100% 62%, 98% 95%, 78% 100%, 51% 90%, 24% 100%, 2% 95%, 0 60%, 0 0);
+}
+
+.jumbotron .row {
+	align-items: center;
+}
